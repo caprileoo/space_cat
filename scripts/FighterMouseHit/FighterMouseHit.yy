@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"FighterMouseHit",
   "isCompatibility":false,
   "isDnD":false,

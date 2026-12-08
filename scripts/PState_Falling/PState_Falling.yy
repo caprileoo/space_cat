@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"PState_Falling",
   "isCompatibility":false,
   "isDnD":false,

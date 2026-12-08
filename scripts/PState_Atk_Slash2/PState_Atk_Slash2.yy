@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"PState_Atk_Slash2",
   "isCompatibility":false,
   "isDnD":false,

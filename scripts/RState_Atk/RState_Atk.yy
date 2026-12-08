@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"RState_Atk",
   "isCompatibility":false,
   "isDnD":false,

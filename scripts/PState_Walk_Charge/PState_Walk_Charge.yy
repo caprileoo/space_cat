@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"PState_Walk_Charge",
   "isCompatibility":false,
   "isDnD":false,

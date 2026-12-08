@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"ProcessAttackToFMouse",
   "isCompatibility":false,
   "isDnD":false,

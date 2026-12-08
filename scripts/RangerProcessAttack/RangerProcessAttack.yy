@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"RangerProcessAttack",
   "isCompatibility":false,
   "isDnD":false,

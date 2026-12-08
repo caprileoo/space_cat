@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"ProcessAttackToSlime",
   "isCompatibility":false,
   "isDnD":false,

@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"SState_Chase",
   "isCompatibility":false,
   "isDnD":false,

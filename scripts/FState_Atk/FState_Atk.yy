@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"FState_Atk",
   "isCompatibility":false,
   "isDnD":false,

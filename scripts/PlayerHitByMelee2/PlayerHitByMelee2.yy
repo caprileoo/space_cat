@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"PlayerHitByMelee2",
   "isCompatibility":false,
   "isDnD":false,

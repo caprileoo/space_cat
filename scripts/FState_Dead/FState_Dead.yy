@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"FState_Dead",
   "isCompatibility":false,
   "isDnD":false,

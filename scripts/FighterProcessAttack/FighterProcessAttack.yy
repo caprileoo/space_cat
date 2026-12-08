@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"FighterProcessAttack",
   "isCompatibility":false,
   "isDnD":false,
